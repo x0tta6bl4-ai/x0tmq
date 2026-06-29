@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.backends._legacy:_Backend"
+
+[project]
+name = "x0tmq"
+version = "0.1.0"
+description = "x0tMQ: x0tta6bl4 MAVLink Quantum — Post-Quantum Authentication for MAVLink v2"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.11"
+
+[tool.setuptools.packages.find]
+include = ["src.*"]
