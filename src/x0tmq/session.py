@@ -30,30 +30,18 @@ import hmac
 import secrets
 from typing import List, Optional, Tuple
 
-try:
-    from src.network.firstparty_vpn.mlkem import (
-        MlKemEncapsulation,
-        MlKemKeyPair,
-        mlkem_decapsulate,
-        mlkem_encapsulate,
-        mlkem_keygen,
-    )
-    from src.network.firstparty_vpn.mldsa import (
-        mldsa_reference_sign,
-        mldsa_reference_verify,
-        mldsa_derive_reference_keypair,
-    )
-except ImportError:
-    import sys as _sys
-    print("""
-╔══════════════════════════════════════════════════════════════════════════╗
-║  x0tMQ requires PQC primitives from the x0tta6bl4 monorepo.           ║
-║                                                                        ║
-║    git clone https://github.com/x0tta6bl4-ai/x0tta6bl4                ║
-║    PYTHONPATH=/path/to/x0tta6bl4 python3 ...                          ║
-╚══════════════════════════════════════════════════════════════════════════╝
-""", file=_sys.stderr)
-    raise
+from src.network.firstparty_vpn.mlkem import (
+    MlKemEncapsulation,
+    MlKemKeyPair,
+    mlkem_decapsulate,
+    mlkem_encapsulate,
+    mlkem_keygen,
+)
+from src.network.firstparty_vpn.mldsa import (
+    mldsa_reference_sign,
+    mldsa_reference_verify,
+    mldsa_derive_reference_keypair,
+)
 
 from .chunk import X0Chunker, X0_CHUNK_MSG_ID, X0_SESSION_INIT_ID, X0_SIGNED_CMD_ID, X0_SESSION_ACK_ID
 from .frame import MavlinkV2Frame
