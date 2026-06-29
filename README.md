@@ -211,3 +211,14 @@ Reference implementations are licensed under [Apache-2.0](LICENSE-CODE).
 **x0tta6bl4** · [GitHub](https://github.com/x0tta6bl4-ai) · [Proton](mailto:x0tta6bl4@proton.me)
 
 *Security researcher, systems engineer. Author of the x0tta6bl4 Zero-Trust mesh platform and NIST PQC integration for constrained UAV networks.*
+
+---
+
+## Related
+
+**x0tMQ** is part of the [x0tta6bl4](https://github.com/x0tta6bl4-ai/x0tta6bl4) mesh networking platform:
+- PQC core (ML-KEM-1024 + ML-DSA-87) at `src/network/firstparty_vpn/`
+- Full demo: `examples/x0tmq_demo.py`
+- MAPE-K self-healing, eBPF dataplane, MaaS API
+
+[![x0tta6bl4](https://img.shields.io/badge/x0tta6bl4-mesh%20platform-blue)](https://github.com/x0tta6bl4-ai/x0tta6bl4)
