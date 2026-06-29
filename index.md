@@ -211,3 +211,9 @@ Reference implementations are licensed under [Apache-2.0](LICENSE-CODE).
 **x0tta6bl4** · [GitHub](https://github.com/x0tta6bl4-ai) · [Proton](mailto:x0tta6bl4@proton.me)
 
 *Security researcher, systems engineer. Author of the x0tta6bl4 Zero-Trust mesh platform and NIST PQC integration for constrained UAV networks.*
+
+<!-- Mermaid.js CDN for rendering sequence diagrams on GitHub Pages -->
+<script type="module">
+  import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+  mermaid.initialize({ startOnLoad: true, theme: 'dark' });
+</script>
