@@ -3,7 +3,7 @@
 
 **Status:** Internet-Draft (Standards Track) · Expires: December 2026
 
-[IETF Draft](/docs/rfc/draft-x0tmq-mavlink-pqc.md) · [Whitepaper](whitepaper.md) · [Benchmarks](#benchmarks) · [Contact](mailto:x0tta6bl4@proton.me) · **[RU](/ru/)**
+[IETF Draft](/docs/rfc/draft-x0tmq-mavlink-pqc.md) · [Whitepaper](whitepaper.md) · [Benchmarks](#benchmarks) · [Contact](mailto:x0tta6bl4@proton.me) · **[RU](/ru.html)**
 
 ---
 
